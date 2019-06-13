@@ -1,5 +1,3 @@
-Welcome to the LLSDA-Lightning-Location-System-Data-Analyzer wiki!
-
 ## 常见问题
 * 1 为什么使用LLDSA.Entities?  
 LLDSA.Entities 可以理解为整车的轮子部分，而任何工程都将从造轮子开始。要造车，首先要有轮子。要么自己造轮子，要么用别人造好的轮子。自己造耗时费力，专业性也有待考证。
