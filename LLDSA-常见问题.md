@@ -9,3 +9,5 @@ LLDSA.Client可以作为实用项目，生成产品图和文字说明。
 * 3 LLDSA能够生成雷击大地密度图么？  
 本项目目前开源部分为: LLDSA.Entities、LLDSA.Service、LLDSA.Interface和LLDSA.Client。 目前尚不具备雷击大地密度图的功能， 计划实现月分布、日分布、雷电流强度分布图等功能。 如果有具备编码能力的GIS工程师愿意参与，欢迎联系我，共同完成这部分特性。贡献者的名字将被将入本项目的Contributer。
 
+* 4 请问数据是哪里的雷电数据？
+本项目在路径 Documents\Sample Source Data文件夹下提供了范例源数据文件。 如需其他大规模的数据， 需用户自行提供。
