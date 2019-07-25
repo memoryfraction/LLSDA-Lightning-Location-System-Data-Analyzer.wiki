@@ -20,3 +20,5 @@ https://dotnet.microsoft.com/download
 ![Source File Data Code Print Screen](https://github.com/memoryfraction/LLSDA-Lightning-Location-System-Data-Analyzer/blob/master/Images/SrcCode.png?raw=true)
 修改65  66 行 srcFile1 ，srcFile2为目标LLS文件， 继续运行项目.  
 注意事项： LLS文件需要编码为UTF-8格式，否则可能会导致读取乱码。
+
+更多特性，敬请期待
