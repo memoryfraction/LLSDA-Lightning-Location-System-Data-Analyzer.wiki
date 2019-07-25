@@ -7,8 +7,8 @@ https://dotnet.microsoft.com/download
 
 2 下载本项目源码。
 
-3 双击打开 "LLSDA.sln", 按F5运行LLSDA.Client.Winform项目，将得到如下界面。
-![image](/Images/Client.Winform.Form.png)
+3 双击打开 "LLSDA.sln", 按F5运行LLSDA.Client.Winform项目，将得到如下界面
+[![image](/Images/Client.Winform.Form.png)]
 
 
-4 点击其中按钮，将绘制出年分布、月分布、时分布图并展示出来。
+4 点击其中按钮，将绘制出年分布、月分布、时分布图并展示出来
