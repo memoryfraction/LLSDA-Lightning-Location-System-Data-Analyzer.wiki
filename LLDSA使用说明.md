@@ -6,7 +6,7 @@
 https://dotnet.microsoft.com/download
 
 2 下载本项目源码
-
+![下载方式截图](https://github.com/memoryfraction/LLSDA-Lightning-Location-System-Data-Analyzer/blob/master/Images/DownloadButton.png)
 
 3 双击打开 "LLSDA.sln", 按F5运行LLSDA.Client.Winform项目，将得到如下界面
 ![Winform](https://github.com/memoryfraction/LLSDA-Lightning-Location-System-Data-Analyzer/blob/master/Images/Client.Winform.Form.png?raw=true)
