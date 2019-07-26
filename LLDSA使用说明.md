@@ -1,3 +1,7 @@
+为什么使用LLDSA?
+场景解释：小明正在忙毕业论文或科研课题，手上有闪电定位数据，需要一份闪电定位数据的分析图/文字描述（年、月、日分布）。 
+简单的分析Excel可以通过宏编程应付，更为复杂的应用宏也有些无能为力。 这时，通过LLDSA，他可以简单的步骤修改数据源，实现分析结果。 如果希望深入，可以更多了解LLDSA的原理。
+
 以下为LLDSA在windows 平台下的使用说明， 目的：使用范例LLS数据生成日分布、月分布、年分布图。
 
 0 确保您正在使用WINDOWS操作系统， 并拥有C#开发环境，本文以[Visual Studio Community 2019](https://visualstudio.microsoft.com/downloads/?rr=https%3A%2F%2Fwww.google.com%2F)(免费版)版本为例。
